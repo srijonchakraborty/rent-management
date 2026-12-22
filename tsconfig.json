@@ -7,6 +7,9 @@
     "noUncheckedIndexedAccess": true,
     "strict": true,
     "target": "ES2022",
+    "paths": {
+      "@lib/*": ["./functions-app/lib/*"]
+    },
     "types": [
       "vite/client"
     ],
@@ -14,6 +17,7 @@
   },
   "include": [
     "src",
+    "functions-app/.blocks-types/*.d.ts",
     "tailwind.config.ts",
     "vite.config.ts"
   ]

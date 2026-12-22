@@ -1,0 +1,11 @@
+{
+  "schemaName": "RentRecord",
+  "collectionName": "RentRecords",
+  "schemaType": 1,
+  "fields": [
+    { "name": "col", "type": "String", "isArray": false },
+    { "name": "docId", "type": "String", "isArray": false },
+    { "name": "orgId", "type": "String", "isArray": false },
+    { "name": "payload", "type": "String", "isArray": false }
+  ]
+}

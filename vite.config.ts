@@ -1,5 +1,6 @@
 import react from "@vitejs/plugin-react";
 import fs from "node:fs";
+import path from "node:path";
 import { defineConfig, loadEnv } from "vite";
 
 // VITE_BLOCKS_DEV_HOST: set this in .env to your project's real domain
@@ -20,6 +21,11 @@ export default defineConfig(({ mode }) => {
 
   return {
     plugins: [react()],
+    resolve: {
+      alias: {
+        "@lib": path.resolve(__dirname, "functions-app/lib")
+      }
+    },
     server: {
       // Vite blocks unrecognized Host headers by default (DNS-rebinding
       // protection) -- without this, a custom domain 404s with "Blocked
