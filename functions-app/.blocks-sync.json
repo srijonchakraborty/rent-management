@@ -1,0 +1,10 @@
+{
+  "project": "D986dedab352c45afb0bf275b057fc167",
+  "version": 0,
+  "baseCommitId": null,
+  "files": {
+    "init.ts": "a96ebc5e77710ce1e40fac8e5ea3e3a51c41dca5d4883be407c95c7a963dd268",
+    "lib/index.ts": "43d2c6062d11ee623425e6c336e4eefa6fc01e793e4bb3b372ec58bf3f1f389b",
+    "middleware/default.ts": "7c38654c84f22433e200062e3ec3f9b1f0a9696f6c5ed9c48804ee1365257987"
+  }
+}

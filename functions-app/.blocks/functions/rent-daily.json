@@ -1,0 +1,5 @@
+{
+  "visibility": "signed-in",
+  "triggers": ["schedule"],
+  "schedules": [{ "cron": "15 20 * * *", "payload": {} }]
+}

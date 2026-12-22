@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "lib": ["ES2023", "DOM"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "noEmit": true,
+    "noUncheckedIndexedAccess": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "ES2022",
+    "types": [],
+    "paths": { "@lib/*": ["./functions-app/lib/*"] }
+  },
+  "include": ["functions-app/**/*.ts", "functions-app/.blocks-types/*.d.ts", "tests/**/*.ts"]
+}

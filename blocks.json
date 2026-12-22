@@ -1,0 +1,20 @@
+{
+  "project": {
+    "tenantId": "",
+    "apiUrl": "https://api.seliseblocks.com",
+    "appDomain": ""
+  },
+  "data": {
+    "schemas": "blocks/data/schemas",
+    "rules": "blocks/data/rules.json"
+  },
+  "localization": {
+    "dictionaries": "blocks/localization"
+  },
+  "repo": {
+    "branch": "dev",
+    "fullName": "srijonchakraborty/rent-management",
+    "provider": "github",
+    "url": "https://github.com/srijonchakraborty/rent-management"
+  }
+}
